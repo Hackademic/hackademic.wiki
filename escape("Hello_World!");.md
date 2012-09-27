@@ -16,6 +16,10 @@ Testers are welcome to test the heck out of the project and please share any rem
 1: Generally its a good practice to open a ticket to the github page bugtracker
 2: If you think it does not belong to the bugtracker(not important or extremely important) feel free to contact us directly
 
+Note for Testers:
+you are advised that the same host runs both the development and production version of the project so please don't try anything too destructive :-)
+
+
 Challenge developpers:
 1: There is a module for automated challenge uploading please use that to submit your challenge for evaluation by the admin.
 2: Contact us if there is any other problem
