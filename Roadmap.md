@@ -1,3 +1,7 @@
+## Todo:
+* Merge next-dev into next
+* Merge the summer code sprint contributions
+
 ## CMS
 
 1. Integrate tinymvc or other php framework(adds some code but speeds up development)
