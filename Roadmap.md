@@ -1,7 +1,6 @@
 ## Todo:
 * Add a tag for v1.5 to current next-dev head
 * Merge next-dev into next
-
 * Merge the summer code sprint contributions into next-dev
 
 
@@ -18,9 +17,18 @@ Rest api frontend which serves json
 
 ## Container engine
 
-0. Extend the daemon to control both vagrant and docker challenges.
-1. Make the communication via a rest interface (we already serve json) (we could use a microframework like flask for this.)
-2. Security -- so far most of the config is default
+1. Extend the daemon to control both vagrant and docker challenges.
+
+2. Make the communication via a rest interface (we already serve json) (we could use a microframework like flask for this.)
+
+3. Security -- so far most of the config is default
+
+4. Extend ContainerEngine support for scripting languages like Python, NodeJS, Ruby on rails. See [issue #181](https://github.com/Hackademic/hackademic/issues/181)
+
+5. Extend the ContainerEngine to support Linux platforms like Fedora, CentOS, and ArchLinux. See [issue #180](https://github.com/Hackademic/hackademic/issues/180).
+
+6. Adding logging support for container daemon runtime error. As of now, the daemon is working properly but if for any chance it fails to work or it crashes, there is no way we can debug this. [See issue #179](https://github.com/Hackademic/hackademic/issues/179)
+
 
 
 ### Ideas
