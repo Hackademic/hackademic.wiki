@@ -1,6 +1,9 @@
 ## Todo:
+* Add a tag for v1.5 to current next-dev head
 * Merge next-dev into next
-* Merge the summer code sprint contributions
+
+* Merge the summer code sprint contributions into next-dev
+
 
 ## CMS
 
